@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Youssef Ramadan · Flutter/Native Developer · Mülheim</title>
-  <meta name="description" content="Youssef Ramadan – Flutter/Native Developer und Software Engineer in Mülheim. 4+ Jahre Erfahrung, 15+ veröffentlichte Apps, Clean Architecture, BLoC, Fintech. Aufenthaltstitel eines EU-Mitgliedstaats, Blaue Karte EU geplant, sofort verfügbar." />
+  <title>Youssef Ramadan · Mobile Software Engineer · Flutter &amp; React Native</title>
+  <meta name="description" content="Youssef Ramadan – Mobile Software Engineer in Mülheim: Flutter, React Native, TypeScript, Kotlin, Swift. 4+ Jahre Erfahrung, 15+ veröffentlichte Apps, Clean Architecture, BLoC/Riverpod, CI/CD. Aufenthaltstitel eines EU-Mitgliedstaats, sofort verfügbar und umzugsbereit in ganz Europa – Deutschland und Polen (Warschau)." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Youssef Ramadan · Flutter/Native Developer · Software Engineer" />
-  <meta property="og:description" content="4+ Jahre Flutter, 15+ Apps in App Store, Google Play & AppGallery. Mülheim · Deutsch B2 · Aufenthaltstitel eines EU-Mitgliedstaats · Blaue Karte EU geplant · sofort verfügbar." />
+  <meta property="og:title" content="Youssef Ramadan · Mobile Software Engineer · Flutter &amp; React Native" />
+  <meta property="og:description" content="4+ Jahre Mobile-Entwicklung mit Flutter, React Native &amp; TypeScript. 15+ Apps in App Store, Google Play &amp; AppGallery. Mülheim · Deutsch B2 · sofort verfügbar · umzugsbereit europaweit (Deutschland, Polen)." />
   <meta property="og:image" content="https://youssefabdelmonem.github.io/assets/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -30,13 +30,18 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Youssef Ramadan",
-    "jobTitle": "Flutter/Native Developer",
+    "jobTitle": "Mobile Software Engineer",
     "url": "https://youssefabdelmonem.github.io/",
     "image": "https://youssefabdelmonem.github.io/assets/youssef.jpg",
     "address": { "@type": "PostalAddress", "addressLocality": "Mülheim", "addressCountry": "DE" },
     "knowsLanguage": ["de", "en", "ar"],
-    "knowsAbout": ["Flutter", "Dart", "Clean Architecture", "BLoC", "Mobile App Development", "CI/CD"],
-    "sameAs": ["https://github.com/YoussefAbdelmonem", "https://www.linkedin.com/in/youssefabdelmonem/"]
+    "knowsAbout": ["Mobile App Development", "Flutter", "Dart", "React Native", "TypeScript", "Kotlin", "Swift", "iOS", "Android", "Clean Architecture", "BLoC", "Riverpod", "CI/CD"],
+    "sameAs": ["https://github.com/YoussefAbdelmonem", "https://www.linkedin.com/in/youssefabdelmonem/"],
+    "seeks": { "@type": "Demand", "name": "Mobile Software Engineer roles" },
+    "workLocation": [
+      { "@type": "Place", "address": { "@type": "PostalAddress", "addressLocality": "Mülheim an der Ruhr", "addressCountry": "DE" } },
+      { "@type": "Place", "address": { "@type": "PostalAddress", "addressLocality": "Warsaw", "addressCountry": "PL" } }
+    ]
   }
   </script>
   <style>
@@ -198,10 +203,16 @@
     .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
     .skill { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px; }
     .skill h4 { font: 700 16px/1.2 "Space Grotesk", sans-serif; margin: 0 0 12px; }
+    .skill .note { margin: -4px 0 12px; color: var(--muted); font-size: 14px; }
+    /* The lead card carries the headline message: mobile first, framework second. */
+    .skill.lead { grid-column: 1 / -1; border-color: color-mix(in srgb, var(--accent) 40%, var(--line)); background: linear-gradient(160deg, var(--accent-soft), var(--surface) 70%); }
+    .skill.lead h4 { color: var(--accent); }
+    .skill.lead .chips li { background: var(--surface); border: 1px solid var(--line); color: var(--text); font-weight: 600; }
 
     /* Edu + languages */
     .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     @media (max-width: 760px) { .two { grid-template-columns: 1fr; } }
+    .trio { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; align-items: start; }
     .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 24px; }
     .panel h4 { font: 700 18px/1.25 "Space Grotesk", sans-serif; margin: 0 0 4px; }
     .panel p { margin: 0; color: var(--muted); }
@@ -243,6 +254,7 @@
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 19-9-9 19-2-8z"/></symbol>
     <symbol id="i-lang" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
     <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
     <symbol id="i-gh" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
@@ -279,12 +291,13 @@
       <div>
         <span class="status" data-i18n="hero.status">Sofort verfügbar · offen für Festanstellung</span>
         <h1>Youssef Ramadan</h1>
-        <p class="role" data-i18n="hero.role">Flutter/Native Developer · Software Engineer</p>
-        <p class="lede" data-i18n="hero.lede">Von der Idee bis in den App Store: In vier Jahren habe ich mehr als 15 Apps veröffentlicht – Marktplätze, Liefer-Plattformen und eine regulierte Fintech-App. Sauber gebaut mit Clean Architecture, abgesichert durch Tests und CI/CD, und spürbar schneller dank KI-gestützter Entwicklung, bei der jede Änderung geprüft wird, bevor sie live geht.</p>
+        <p class="role" data-i18n="hero.role">Mobile Software Engineer · Flutter &amp; React Native</p>
+        <p class="lede" data-i18n="hero.lede">Ich bin Mobile-Entwickler – iOS und Android sind mein Zuhause, unabhängig vom Framework. Mein Hauptstack ist Flutter, dazu React Native und TypeScript, Kotlin und Swift, wenn es nativ sein muss. In vier Jahren habe ich mehr als 15 Apps veröffentlicht – Marktplätze, Liefer-Plattformen und eine regulierte Fintech-App. Sauber gebaut mit Clean Architecture und BLoC/Riverpod, abgesichert durch Tests und CI/CD, und spürbar schneller dank KI-gestützter Entwicklung, bei der jede Änderung geprüft wird, bevor sie live geht.</p>
         <ul class="meta">
           <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span data-i18n="hero.loc">Mülheim, Deutschland</span></li>
           <li><svg aria-hidden="true"><use href="#i-lang"/></svg><span data-i18n="hero.langs">Deutsch B2 · Englisch sehr gut · Arabisch Muttersprache</span></li>
           <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="hero.permit">Ich lebe in Mülheim und verfüge über einen Aufenthaltstitel eines EU-Mitgliedstaats. Für eine Anstellung in Deutschland beantrage ich die Blaue Karte EU.</span></li>
+          <li><svg aria-hidden="true"><use href="#i-move"/></svg><span data-i18n="hero.move">Umzugsbereit in ganz Europa · Deutschland &amp; Polen (Warschau)</span></li>
         </ul>
         <div class="actions">
           <a class="btn primary" href="mailto:youssefabdelmonem2000@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="cta.mail">Kontakt aufnehmen</span></a>
@@ -344,7 +357,7 @@
         <div><p class="eyebrow" data-i18n="approach.eyebrow">Arbeitsweise</p><h2 data-i18n="approach.title">Wie ich arbeite</h2></div>
       </div>
       <div class="approach">
-        <div class="pillar"><div class="ico"><svg aria-hidden="true"><use href="#i-layers"/></svg></div><h4 data-i18n="ap1.t">Saubere Architektur</h4><p data-i18n="ap1.d">Clean Architecture, BLoC/Cubit und feature-basierte Module. Ich definiere Architektur- und Coding-Standards, damit komplexe Multi-Role-Apps wartbar und testbar bleiben.</p></div>
+        <div class="pillar"><div class="ico"><svg aria-hidden="true"><use href="#i-layers"/></svg></div><h4 data-i18n="ap1.t">Saubere Architektur</h4><p data-i18n="ap1.d">Clean Architecture, BLoC/Cubit oder Riverpod und feature-basierte Module – in Flutter wie in React Native. Ich definiere Architektur- und Coding-Standards, damit komplexe Multi-Role-Apps wartbar und testbar bleiben.</p></div>
         <div class="pillar"><div class="ico"><svg aria-hidden="true"><use href="#i-check"/></svg></div><h4 data-i18n="ap2.t">Qualität & Tests</h4><p data-i18n="ap2.d">Unit-, Widget- und Golden-Tests, statische Analyse und Code Reviews über Pull Requests. Dazu Dokumentation, mit der neue Entwickler schnell produktiv werden.</p></div>
         <div class="pillar"><div class="ico"><svg aria-hidden="true"><use href="#i-rocket"/></svg></div><h4 data-i18n="ap3.t">Release & Monitoring</h4><p data-i18n="ap3.d">CI/CD mit GitHub Actions, Fastlane und Codemagic. Nach jedem Release überwache ich App-Health mit Crashlytics, Sentry und Flutter DevTools.</p></div>
         <div class="pillar"><div class="ico"><svg aria-hidden="true"><use href="#i-spark"/></svg></div><h4 data-i18n="ap4.t">KI-gestützt – aber geprüft</h4><p data-i18n="ap4.d">Täglich Claude Code mit Projektanweisungen und Figma MCP für schnelles Design-to-Code. Jede Änderung wird reviewed, analysiert und getestet, bevor sie live geht.</p></div>
@@ -359,7 +372,7 @@
         <article class="job">
           <time data-i18n="job1.date">09/2024 – 11/2026</time>
           <div>
-            <h4>Flutter Developer</h4>
+            <h4>Mobile Developer · Flutter &amp; React Native</h4>
             <p class="co">Al Almiya Alhura</p>
             <ul data-i18n-list="job1.points"></ul>
           </div>
@@ -367,7 +380,7 @@
         <article class="job">
           <time>11/2022 – 09/2024</time>
           <div>
-            <h4>Flutter Developer</h4>
+            <h4>Mobile Developer · Flutter &amp; React Native</h4>
             <p class="co">Neop</p>
             <ul data-i18n-list="job2.points"></ul>
           </div>
@@ -378,12 +391,24 @@
     <section id="skills" class="wrap">
       <div class="sec-head">
         <div><p class="eyebrow" data-i18n="skills.eyebrow">Kenntnisse</p><h2 data-i18n="skills.title">Technologien & Tools</h2></div>
+        <p data-i18n="skills.sub">Flutter und Dart jeden Tag, React Native und TypeScript im Produktiv-Einsatz, Kotlin und Swift, wenn es nativ sein muss.</p>
       </div>
       <div class="skills" id="skill-list"></div>
     </section>
 
     <section class="wrap">
-      <div class="two">
+      <div class="trio">
+        <div class="panel">
+          <p class="eyebrow" data-i18n="move.eyebrow">Standort &amp; Mobilität</p>
+          <h4 data-i18n="move.t">Umzugsbereit in ganz Europa</h4>
+          <p data-i18n="move.d">Meine Basis ist Mülheim an der Ruhr. Für die richtige Mobile-Rolle ziehe ich europaweit um – deutschlandweit, nach Polen (z. B. Warschau) oder in ein anderes EU-Land.</p>
+          <ul class="chips" style="margin-top:14px">
+            <li data-i18n="move.c1">Deutschlandweit</li>
+            <li data-i18n="move.c2">Polen · Warschau</li>
+            <li data-i18n="move.c3">EU-weit</li>
+            <li data-i18n="move.c4">Vor Ort · hybrid · remote</li>
+          </ul>
+        </div>
         <div class="panel">
           <p class="eyebrow" data-i18n="edu.eyebrow">Ausbildung</p>
           <h4 data-i18n="edu.degree">B.Sc. Bioinformatik</h4>
@@ -405,7 +430,7 @@
       <div class="cta">
         <div>
           <h2 data-i18n="contact.title">Lassen Sie uns ins Gespräch kommen.</h2>
-          <p data-i18n="contact.text">Ich bin ab sofort verfügbar und freue mich über Gespräche zu Flutter-Positionen in Deutschland – vor Ort in NRW, hybrid oder remote.</p>
+          <p data-i18n="contact.text">Ich bin ab sofort verfügbar und freue mich über Gespräche zu Mobile-Positionen (Flutter, React Native) – in Deutschland, in Polen oder europaweit, vor Ort, hybrid oder remote.</p>
         </div>
         <div class="actions">
           <a class="btn primary" href="mailto:youssefabdelmonem2000@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>youssefabdelmonem2000@gmail.com</a>
@@ -625,19 +650,30 @@
     ];
 
     const SKILLS = [
-      { t: { de: "Flutter & Dart", en: "Flutter & Dart" }, items: ["Dart", "Flutter", "Futures & Streams", "Widget Lifecycle & Rendering", "Animations", "Flutter DevTools"] },
-      { t: { de: "Architektur", en: "Architecture" }, items: ["Clean Architecture", "BLoC / Cubit", "Feature-based Modules", "SOLID", "Design Patterns", "Design Systems"] },
+      /* The lead card spans the full row: the point is the platform, not one framework. */
+      {
+        lead: true,
+        t: { de: "Mobile – plattformübergreifend & nativ", en: "Mobile – cross-platform & native" },
+        note: {
+          de: "Ich bin Mobile-Entwickler, nicht Framework-Entwickler. Flutter ist mein Hauptstack – React Native und TypeScript nutze ich produktiv, Kotlin und Swift dort, wo es nativ sein muss.",
+          en: "I'm a mobile engineer, not a framework specialist. Flutter is my main stack – I ship React Native and TypeScript in production, and reach for Kotlin or Swift when it has to be native.",
+        },
+        items: ["Flutter", "Dart", "React Native", "TypeScript", "Kotlin", "Swift", { de: "iOS & Android", en: "iOS & Android" }, { de: "App Store · Google Play · AppGallery", en: "App Store · Google Play · AppGallery" }],
+      },
+      { t: { de: "Flutter im Detail", en: "Flutter in depth" }, items: ["Futures & Streams", { de: "Widget-Lifecycle & Rendering", en: "Widget Lifecycle & Rendering" }, "Animations", "GoRouter", "Flutter DevTools"] },
+      { t: { de: "Architektur", en: "Architecture" }, items: ["Clean Architecture", "BLoC / Cubit", "Riverpod", "Feature-based Modules", "SOLID", "Design Patterns", "Design Systems"] },
       { t: { de: "Testing & Qualität", en: "Testing & quality" }, items: ["Unit Tests", "Widget Tests", "Golden Tests", "Static Analysis", "Code Review"] },
-      { t: { de: "KI-gestützte Entwicklung", en: "AI-first engineering" }, items: ["Claude Code", "CLAUDE.md", "MCP (Figma)", "Context Management", "GitHub Copilot"] },
-      { t: { de: "Plattform & Integrationen", en: "Platform & integrations" }, items: ["REST APIs", "Firebase", "FCM Push", "Apple Pay & Card Payments", "Secure Storage", "Deep Links", "Google Maps", "Socket.IO · Pusher · SignalR", "Agora Video", "Crashlytics · Sentry"] },
+      { t: { de: "KI-gestützte Entwicklung", en: "AI-first engineering" }, items: ["Claude Code", "CLAUDE.md", "MCP (Figma)", "Context Management", "GitHub Copilot", "Codex", "Cursor"] },
+      { t: { de: "Plattform & Integrationen", en: "Platform & integrations" }, items: ["REST APIs", "Firebase", "FCM Push", "Apple Pay & Card Payments", { de: "Secure Storage (Keychain · Keystore)", en: "Secure Storage (Keychain · Keystore)" }, { de: "Biometrie (Face ID · Touch ID)", en: "Biometrics (Face ID · Touch ID)" }, "Deep Links", "Google Maps", "Socket.IO · Pusher · SignalR", "Agora Video"] },
       { t: { de: "CI/CD & Tools", en: "CI/CD & tooling" }, items: ["GitHub Actions", "Fastlane", "Codemagic", "Git / GitHub", "Jira", "Figma"] },
-      { t: { de: "Außerdem", en: "Also" }, items: ["Kotlin", "Swift", "Java", "Node.js", "TypeScript", "C#"] },
+      { t: { de: "Monitoring & Performance", en: "Observability & performance" }, items: ["Crashlytics", "Sentry", { de: "Crash-freie Sessions", en: "Crash-free Sessions" }, { de: "Performance-Profiling", en: "Performance Profiling" }, { de: "Memory- & Rendering-Optimierung", en: "Memory & Rendering Optimisation" }] },
+      { t: { de: "Außerdem", en: "Also" }, items: ["Java", "Node.js", "Python", "C#"] },
     ];
 
     const I18N = {
       de: {
         "job1.points": [
-          "Verantwortung für komplexe Features end-to-end – vom technischen Design bis zum Store-Release – gemeinsam mit Design, Produktmanagement und Backend in einem Ökosystem aus drei Apps (Kunde, Anbieter, Fahrer).",
+          "Verantwortung für umsatzkritische Flows end-to-end – Menü- und Produktsuche, Warenkorb, Checkout, Zahlungen und Live-Lieferverfolgung – in einem Ökosystem aus drei Apps (Kunde, Anbieter, Fahrer), gemeinsam mit Design, Produktmanagement und Backend.",
           "Architektur und Coding-Standards für alle Apps definiert (Clean Architecture, BLoC/Cubit), damit Multi-Role-Features wartbar und testbar bleiben.",
           "Zahlungen (Kartenzahlung, Apple Pay), Firebase, FCM-Push und Analytics integriert. Race Conditions im Payment-Flow behoben – Beitrag zu 15 % höherer Nutzerbindung.",
           "Technische Dokumentation (READMEs, Architektur-Übersichten, API-Notizen, Onboarding-Guides) und Monitoring nach jedem Release mit Crashlytics.",
@@ -646,6 +682,7 @@
         "job2.points": [
           "Arbeit im Scrum-Team mit Produktmanagement, QA und Scrum Master – Features von der Sprint-Planung über die QA-Abnahme bis zum Release.",
           "App-Features umgesetzt und REST-APIs sowie Drittanbieter-Services integriert, um Funktionsumfang und Nutzererlebnis zu verbessern.",
+          "Neben den Flutter-Apps die React-Native-App des Unternehmens mitentwickelt: Features in TypeScript gebaut und gepflegt, Bugs behoben und REST-APIs für iOS und Android integriert.",
         ],
         "video.label": "Video-Version",
         "cicd.lessons": [
@@ -658,23 +695,24 @@
       en: {
         "nav.projects": "Projects", "nav.experience": "Experience", "nav.skills": "Skills", "nav.contact": "Contact",
         "hero.status": "Available immediately · open to full-time roles",
-        "hero.role": "Flutter/Native Developer · Software Engineer",
-        "hero.lede": "From idea to the App Store: in four years I have shipped more than 15 apps – marketplaces, delivery platforms and a regulated fintech app. Built cleanly with Clean Architecture, backed by tests and CI/CD, and noticeably faster thanks to AI-driven development where every change is reviewed before it goes live.",
+        "hero.role": "Mobile Software Engineer · Flutter & React Native",
+        "hero.lede": "I'm a mobile engineer – iOS and Android are home to me, whatever the framework. Flutter is my main stack, alongside React Native and TypeScript, plus Kotlin and Swift when it has to be native. In four years I have shipped more than 15 apps – marketplaces, delivery platforms and a regulated fintech app. Built cleanly with Clean Architecture and BLoC/Riverpod, backed by tests and CI/CD, and noticeably faster thanks to AI-driven development where every change is reviewed before it goes live.",
         "hero.loc": "Mülheim, Germany",
         "hero.langs": "German B2 · English advanced · Arabic native",
+        "hero.move": "Willing to relocate anywhere in Europe · Germany & Poland (Warsaw)",
         "hero.permit": "I live in Mülheim, Germany and hold a residence permit from an EU member state. I will apply for the EU Blue Card with a German employment contract.",
         "cta.mail": "Get in touch", "cta.cv": "Résumé (PDF)", "cta.copy": "Copy e-mail",
         "facts.years": "years of professional experience", "facts.apps": "apps shipped", "facts.stores": "app stores: Apple, Google, Huawei", "facts.german": "German (CEFR level)",
         "projects.eyebrow": "Projects", "projects.title": "Apps I've built",
         "projects.sub": "Production apps on the App Store, Google Play and AppGallery. Short showcase videos walk through the key flows.",
         "approach.eyebrow": "Approach", "approach.title": "How I work",
-        "ap1.t": "Clean architecture", "ap1.d": "Clean Architecture, BLoC/Cubit and feature-based modules. I define architecture and coding standards so complex multi-role apps stay maintainable and testable.",
+        "ap1.t": "Clean architecture", "ap1.d": "Clean Architecture, BLoC/Cubit or Riverpod and feature-based modules – in Flutter as in React Native. I define architecture and coding standards so complex multi-role apps stay maintainable and testable.",
         "ap2.t": "Quality & testing", "ap2.d": "Unit, widget and golden tests, static analysis and code review through pull requests – plus documentation that gets new developers productive fast.",
         "ap3.t": "Release & monitoring", "ap3.d": "CI/CD with GitHub Actions, Fastlane and Codemagic. After every release I monitor app health with Crashlytics, Sentry and Flutter DevTools.",
         "ap4.t": "AI-assisted – and verified", "ap4.d": "Daily Claude Code with project instructions and Figma MCP for fast design-to-code. Every change is reviewed, analysed and tested before it ships.",
         "exp.eyebrow": "Experience", "exp.title": "Where I've worked", "job1.date": "09/2024 – 11/2026",
         "job1.points": [
-          "Own complex features end-to-end, from technical design to store release, with designers, product managers and backend engineers across a three-app ecosystem (customer, vendor, driver).",
+          "Own revenue-critical flows end to end – menu and product discovery, basket, checkout, payments and real-time delivery tracking – across a three-app ecosystem (customer, vendor, driver), with designers, product managers and backend engineers.",
           "Defined the architecture and coding standards across apps (Clean Architecture, BLoC/Cubit) so multi-role features stay maintainable and testable.",
           "Integrated payments (card checkout, Apple Pay), Firebase, FCM push and analytics. Fixed race conditions in the payment flow, contributing to a 15% increase in user retention.",
           "Write technical documentation (READMEs, architecture overviews, API notes, onboarding guides) and monitor app health after each release with Crashlytics.",
@@ -683,12 +721,17 @@
         "job2.points": [
           "Worked in a Scrum team with product managers, QA and a Scrum Master, taking features from sprint planning through QA verification to release.",
           "Implemented app features and integrated RESTful APIs and third-party services to improve functionality and user experience.",
+          "Contributed to the company's React Native app alongside the Flutter apps: built and maintained features in TypeScript, fixed bugs, and integrated REST APIs across iOS and Android.",
         ],
         "skills.eyebrow": "Skills", "skills.title": "Technologies & tools",
+        "skills.sub": "Flutter and Dart every day, React Native and TypeScript in production, Kotlin and Swift when it has to be native.",
+        "move.eyebrow": "Location & mobility", "move.t": "Willing to relocate anywhere in Europe",
+        "move.d": "My base is Mülheim an der Ruhr. For the right mobile role I will relocate anywhere in Europe – across Germany, to Poland (Warsaw, for example) or to another EU country.",
+        "move.c1": "Across Germany", "move.c2": "Poland · Warsaw", "move.c3": "EU-wide", "move.c4": "On-site · hybrid · remote",
         "edu.eyebrow": "Education", "edu.degree": "B.Sc. in Bioinformatics", "edu.school": "Faculty of Computers & Information Sciences, Mansoura University, Egypt",
         "langs.eyebrow": "Languages", "langs.de": "German", "langs.delvl": "B2 (CEFR)", "langs.en": "English", "langs.enlvl": "advanced", "langs.ar": "Arabic", "langs.arlvl": "native",
         "contact.title": "Let's talk.",
-        "contact.text": "I'm available immediately and happy to talk about Flutter roles in Germany – on-site in NRW, hybrid or remote.",
+        "contact.text": "I'm available immediately and happy to talk about mobile roles (Flutter, React Native) – in Germany, in Poland or anywhere in Europe, on-site, hybrid or remote.",
         "privacy.t": "Privacy",
         "privacy.d": "This website sets no cookies and loads no third-party content; fonts, videos and scripts are served locally. Your language choice (DE/EN) is only stored locally in your browser and is never transmitted.",
         "privacy.d4": "For anonymous visitor statistics I use GoatCounter (goatcounter.com). It receives the page visited, the referrer or a ref parameter in the link, browser, screen size and country, plus clicks on the résumé, e-mail, store links and videos. No cookies are set; IP address and user agent are not stored but only turned into aggregate numbers, so no profiles of individual people are created. The legal basis is my legitimate interest in simple audience measurement (Art. 6(1)(f) GDPR).",
@@ -807,8 +850,9 @@
       CARDS.forEach(c => c.update());
       CICD.update();
       document.getElementById("skill-list").replaceChildren(...SKILLS.map(s => {
-        const d = document.createElement("div"); d.className = "skill";
-        d.innerHTML = `<h4>${esc(pick(s.t))}</h4><ul class="chips">${s.items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>`;
+        const d = document.createElement("div"); d.className = s.lead ? "skill lead" : "skill";
+        const note = s.note ? `<p class="note">${esc(pick(s.note))}</p>` : "";
+        d.innerHTML = `<h4>${esc(pick(s.t))}</h4>${note}<ul class="chips">${s.items.map(i => `<li>${esc(pick(i))}</li>`).join("")}</ul>`;
         return d;
       }));
       document.querySelectorAll("[data-i18n-list]").forEach(ul => {
